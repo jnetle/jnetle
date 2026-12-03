@@ -11,6 +11,7 @@ The portfolio site lives in a separate repo, `jnetle/jnetle.github.io`, served a
 ## Structure
 
 - `README.md` — the profile page content, displayed publicly on GitHub
+- `docs/` — redirect-only GitHub Pages site: `index.html` and `404.html` send any `jnetle.github.io/jnetle/...` URL to the same path on `https://jnetle.github.io/`
 
 ## Development
 
