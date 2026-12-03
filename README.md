@@ -9,6 +9,6 @@
 
 20+ years building real-time, data-heavy web apps.
 
-### → [jnetle.github.io/jnetle](https://jnetle.github.io/jnetle/)
+### → [jnetle.github.io](https://jnetle.github.io/)
 
 Experience, independent projects, skills and resume.
